@@ -1,0 +1,79 @@
+# ── Python ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.Python
+
+# ── Virtual environments ────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── uv ─────────────────────────────────────────────
+.uv/
+
+# ── Environment & secrets ───────────────────────────
+.env
+.env.local
+.env.*.local
+*.secret
+
+# ── Data — generated & personal ────────────────────
+data/chroma_db/
+data/jobs.db
+data/jobs_cache/*
+!data/jobs_cache/.gitkeep
+data/cv/adapted/*
+!data/cv/adapted/.gitkeep
+data/cover_letters/*
+!data/cover_letters/.gitkeep
+
+# ── Data — personal files (keep structure, not content)
+data/cv/master/*.pdf
+data/cv/master/*.tex
+
+# ── Logs ────────────────────────────────────────────
+*.log
+logs/
+
+# ── Tests & cache ───────────────────────────────────
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+coverage.xml
+
+# ── IDE ─────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ── Docker ──────────────────────────────────────────
+docker-compose.override.yml
+
+# ── Playwright ──────────────────────────────────────
+test-results/
+playwright-report/
+
+# ── Jupyter ─────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Models cache ────────────────────────────────────
+.cache/
+models/
+
+# ── Scripts output ──────────────────────────────────
+data/jobs_cache/*.json
+data/jobs_cache/*.png
